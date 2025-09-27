@@ -9,8 +9,6 @@ const DriveCallback = () => {
         const handleCallback = async () => {
             const code = searchParams.get('code');
             const state = searchParams.get('state');
-            alert(code)
-            alert(state)
 
             if (!code || !state) {
                 // Send error message to parent window
@@ -24,9 +22,6 @@ const DriveCallback = () => {
 
             try {
                 const result = await handleDriveCallback(code, state);
-
-                alert(JSON.stringify(result))
-
                 if (result.success) {
                     // Send success message to parent window
                     window.opener?.postMessage({

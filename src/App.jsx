@@ -10,6 +10,7 @@ import GoogleCallback from './pages/auth/google-callback';
 import DriveCallback from './pages/auth/drive-callback';
 import DriveConnect from './pages/drive-connect';
 import Dashboard from './pages/dashboard';
+import ProfileEditor from './pages/profile-editor';
 
 const Example = React.lazy(() => import('./pages/example'))
 
@@ -81,6 +82,7 @@ export default function App() {
         <Route path="/auth/google-drive-callback" element={<DriveCallback />} />
         <Route path="/drive-connect" element={<DriveConnect />} />
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/profile" element={<ProfileEditor />} />
         <Route path="/example" element={<Suspense fallback={<div className="text-muted-foreground">Loading…</div>}><Example /></Suspense>} />
       </Routes>
     </Suspense>
