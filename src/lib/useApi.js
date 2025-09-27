@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:8888/api/zume';
+const API_BASE = 'https://devh.in/api/zume';
 
 
 export function Token() {
